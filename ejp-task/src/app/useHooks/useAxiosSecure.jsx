@@ -5,7 +5,7 @@ import { useEffect } from "react";
 import { useMyContext } from "../context/MyContext";
 
 const axiosSecure = axios.create({
-  baseURL: "http://localhost:5050",
+  baseURL: "https://ejp-task-server.vercel.app",
 });
 const useAxiosSecure = () => {
   /*  const navigate = useNavigate(); */

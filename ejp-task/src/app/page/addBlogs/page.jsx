@@ -61,7 +61,7 @@ const AddBlogPage = () => {
 
   return (
     <ProtectedRoute>
-      <div className="w-7/12 mx-auto my-10">
+      <div className="md:w-7/12 lg:w-7/12 w-11/12 mx-auto my-10">
         <h1 className="text-3xl font-bold mb-6">Add New Blog</h1>
 
         <form

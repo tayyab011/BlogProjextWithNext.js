@@ -1,4 +1,5 @@
 "use client";
+
 import ProtectedRoute from "@/app/components/ProtectedRoute";
 import useAxiosSecure from "@/app/useHooks/useAxiosSecure";
 import { useParams } from "next/navigation";

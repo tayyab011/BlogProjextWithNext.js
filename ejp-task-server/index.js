@@ -5,7 +5,11 @@ import dotenv from "dotenv";
 dotenv.config();
 
 import admin from "firebase-admin";
-const serviceAccount = "./blog.json";
+const decoded = Buffer.from(process.env.FB_SERVICE_KEY, "base64").toString(
+  "utf8"
+);
+const serviceAccount = JSON.parse(decoded);
+/* const serviceAccount = "./blog.json"; */
 /* const serviceAccount = "./blog.json"; */
 // index.js
 
@@ -54,7 +58,7 @@ const client = new MongoClient(process.env.uri, {
 
 async function run() {
   try {
-    await client.connect();
+   /*  await client.connect(); */
 
     const db = client.db("blogs");
     const usersCollection = db.collection("users");
@@ -118,7 +122,7 @@ async function run() {
   });
 
     // Send a ping to confirm a successful connection
-    await client.db("admin").command({ ping: 1 });
+  /*   await client.db("admin").command({ ping: 1 }); */
     console.log(
       "Pinged your deployment. You successfully connected to MongoDB!"
     );

@@ -19,7 +19,7 @@ const Navbar = () => {
           href="/"
           className={isActive("/") ? "text-primary font-bold" : ""}
         >
-          Home
+          Homes
         </Link>
         <Link
           href="/page/blogs"

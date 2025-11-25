@@ -14,7 +14,7 @@ const page = () => {
   const [err, seterr] = useState("");
   const [errpass, seterrpass] = useState("");
 
-  const { registerWithGoogle, registers, updateUser, setUser, loading } =
+  const { registerWithGoogle, registers, updateUser, setUser  } =
     useMyContext();
 
   const hndlreg = async (e) => {
@@ -120,7 +120,13 @@ const page = () => {
       console.log(err);
     }
   };
-
+/* if (loading) {
+  return (
+    <div className="flex justify-center items-center h-64">
+      <span className="loading loading-spinner text-primary loading-lg"></span>
+    </div>
+  );
+}else{ */
   return (
     <div className="w-11/12 mx-auto flex justify-center items-center min-h-screen">
       <form
@@ -200,6 +206,7 @@ const page = () => {
       </form>
     </div>
   );
+/* } */
 };
 
 export default page;

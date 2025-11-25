@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Blog Project
 
-## Getting Started
+A modern blog website built with React and Tailwind CSS. This project features a clean design for reading articles with smooth user experience.
 
-First, run the development server:
+## Project Description
 
+This is a blog application that shows articles in a beautiful layout. It works on all devices - desktop, tablet, and mobile. The design is modern and easy to read.
+
+## Setup & Installation
+
+### What you need first:
+- Node.js (version 14 or higher)
+- npm or yarn
+
+### Step by step installation:
+
+1. Download the project:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+git clone https://github.com/tayyab011/BlogProjextWithNext.js.git
+cd ejp-task for client
+cd ejp-task-server for server
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2 Install packages:
+npm install
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3 Run the project:
+npm run dev (for client side)
+npm start  (for server side)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
+Technologies Used
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1/React.js
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2/Tailwind CSS
+
+3/React Router
+
+4/Vercel (for deployment)
+
+
+Live Website: https://blog-project-client-beta.vercel.app

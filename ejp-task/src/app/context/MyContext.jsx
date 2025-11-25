@@ -18,6 +18,7 @@ const registers = (email, password) => {
 };
 
 const registerWithGoogle=()=>{
+  
 return signInWithPopup(auth, googleprovider);
 }
  useEffect(() => {
